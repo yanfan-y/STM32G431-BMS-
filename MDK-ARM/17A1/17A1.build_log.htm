@@ -1,0 +1,75 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¦ÌVision V5.43.1.0
+Copyright (C) 2025 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: 1 y'f, 1, LIC=IK1BF-67TII-74VS0-BNMXJ-E1BV2-X4PLR
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.43.0.0
+Toolchain Path:  D:\lanqiao\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 7 (build 960)
+Assembler:       Armasm.exe V5.06 update 7 (build 960)
+Linker/Locator:  ArmLink.exe V5.06 update 7 (build 960)
+Library Manager: ArmAr.exe V5.06 update 7 (build 960)
+Hex Converter:   FromElf.exe V5.06 update 7 (build 960)
+CPU DLL:         SARMCM3.DLL V5.43.0.0
+Dialog DLL:      DCM.DLL V1.17.5.0
+Target DLL:      CMSIS_AGDI.dll V1.33.24.0
+Dialog DLL:      TCM.DLL V1.56.6.0
+ 
+<h2>Project:</h2>
+D:\lanqiaotext\17A1\MDK-ARM\17A1.uvprojx
+Project File Date:  04/10/2026
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\lanqiao\ARM\ARMCC\Bin'
+Build target '17A1'
+compiling fun.c...
+..\code\fun.h(8): warning:  #1295-D: Deprecated declaration key_scan - give arg types
+  uint8_t key_scan();
+..\code\fun.h(10): warning:  #1295-D: Deprecated declaration key_show - give arg types
+  void key_show();
+..\code\fun.h(11): warning:  #1295-D: Deprecated declaration lcd_show - give arg types
+  void lcd_show();
+..\code\fun.h(12): warning:  #1295-D: Deprecated declaration uart_show - give arg types
+  void  uart_show();
+..\code\fun.h(14): warning:  #1295-D: Deprecated declaration key1 - give arg types
+  void  key1();
+..\code\fun.h(15): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\code\head.h(24): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\code\fun.c: 7 warnings, 0 errors
+linking...
+Program Size: Code=24602 RO-data=5306 RW-data=80 ZI-data=2104  
+FromELF: creating hex file...
+"17A1\17A1.axf" - 0 Error(s), 7 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                https://www.keil.com/pack/ARM.CMSIS.6.3.0.pack
+                ARM::CMSIS@6.3.0
+                CMSIS (Common Microcontroller Software Interface Standard)
+   * Component: CORE Version: 6.2.0
+
+Package Vendor: Keil
+                https://www.keil.com/pack/Keil.STM32G4xx_DFP.2.2.0.pack
+                Keil::STM32G4xx_DFP@2.2.0
+                STMicroelectronics STM32G4 Series Device Support
+
+<h2>Collection of Component include folders:</h2>
+  ./RTE/_17A1
+  D:/lanqiao/ARM/CMSIS/6.3.0/CMSIS/Core/Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE@6.2.0
+      Include file:  CMSIS/Core/Include/tz_context.h
+Build Time Elapsed:  00:00:02
+</pre>
+</body>
+</html>
